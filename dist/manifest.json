@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "日志检索器",
+  "version": "0.1.0",
+  "description": "本地日志正则检索与上下文分析，纯本地处理，日志不上传",
+  "permissions": ["storage"],
+  "action": {
+    "default_title": "打开日志检索器"
+  },
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+  "icons": {
+    "16": "icon.svg",
+    "48": "icon.svg",
+    "128": "icon.svg"
+  }
+}

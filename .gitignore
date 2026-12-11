@@ -1,0 +1,19 @@
+# IDE / 工具目录（与代码无关）
+.idea/
+.workbuddy/
+.vscode/
+
+# 依赖
+node_modules/
+
+# 根目录调试截图与临时探针
+/_*.png
+/_*.html
+/_*.js
+/vl-race.*
+/ui-preview.png
+
+# 备份与系统文件
+*.bak
+.DS_Store
+Thumbs.db
